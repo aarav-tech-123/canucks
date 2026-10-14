@@ -1256,7 +1256,7 @@ if (!empty($img_url)) {
                             <i class="fab fa-facebook-f"></i>
                         </a>
 
-                        <a href="https://www.instagram.com/canucks.migration.ca?igsh=MTdmYTJ4NjBya2p4eA==">
+                        <a href="https://www.instagram.com/canucks.immigration.ca">
 
                             <i class="fab fa-instagram"></i>
 
@@ -1998,7 +1998,7 @@ if (!empty($img_url)) {
 
 
                                     <a
-                                        href="https://www.instagram.com/canucks.migration.ca?igsh=MTdmYTJ4NjBya2p4eA==">
+                                        href="https://www.instagram.com/canucks.immigration.ca">
 
                                         <i
                                             class="fab fa-instagram">

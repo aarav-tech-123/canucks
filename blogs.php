@@ -496,7 +496,7 @@ if ($result === false) {
                 <div class="top-right">
                     <div class="social-icon d-flex align-items-center">
                         <a href="https://www.facebook.com/CanucksImmigration"> <i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/canucks.migration.ca?igsh=MTdmYTJ4NjBya2p4eA=="><i
+                        <a href="https://www.instagram.com/canucks.immigration.ca"><i
                                 class="fab fa-instagram"></i></a>
                     </div>
                 </div>
@@ -652,7 +652,7 @@ if ($result === false) {
                                     <span><i class="fas fa-calendar-alt"></i> <?php echo date("F j, Y", strtotime($row['post_date'])); ?></span>
                                     <span><i class="fas fa-user"></i> <?php echo htmlspecialchars($author); ?></span>
                                 </div>
-                                <h3 class="blog-title"><?php echo htmlspecialchars($row['post_title']); ?></h3>
+                                <h3 class="blog-title"><?php echo htmlspecialchars_decode($row['post_title']); ?></h3>
                                 <p class="blog-excerpt"><?php echo substr(strip_tags($row['post_content']), 0, 120); ?>...</p>
                                 <span class="read-more">Read More</span>
                             </div>
@@ -700,7 +700,7 @@ if ($result === false) {
                                 <div class="social-icon d-flex align-items-center">
                                     <a href="https://www.facebook.com/CanucksImmigration"><i
                                             class="fab fa-facebook-f"></i></a>
-                                    <a href="https://www.instagram.com/canucks.migration.ca?igsh=MTdmYTJ4NjBya2p4eA=="><i
+                                    <a href="https://www.instagram.com/canucks.immigration.ca"><i
                                             class="fab fa-instagram"></i></a>
                                 </div>
                             </div>
