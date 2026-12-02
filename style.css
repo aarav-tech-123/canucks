@@ -1,3 +1,25 @@
 .circle-progress-title {
     color: var(--header);
 }
+
+/* Floating toll-free call box */
+.floating-call-box{position:fixed;right:20px;bottom:100px;z-index:9999;display:flex;align-items:center;gap:12px;background:#fff;color:#222;padding:12px 18px;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.25);text-decoration:none;border-left:5px solid #d52b1e;font-family:inherit;line-height:1.3;transition:transform .2s}
+.floating-call-box:hover{transform:translateY(-3px);color:#222}
+.floating-call-box .fcb-icon{width:42px;height:42px;flex:none;border-radius:50%;background:#d52b1e;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px}
+.floating-call-box .fcb-text{display:flex;flex-direction:column;font-size:12px;color:#555}
+.floating-call-box .fcb-text strong{font-size:16px;color:#111}
+@media(max-width:480px){.floating-call-box{right:10px;bottom:90px;padding:8px 12px}.floating-call-box .fcb-text strong{font-size:14px}}
+
+/* Customer reviews */
+.reviews-slider{margin-top:30px}
+.reviews-slider .slick-track{display:flex}
+.reviews-slider .slick-slide{height:auto}
+.reviews-slider .slick-slide>div{height:100%}
+.review-card{display:flex!important;flex-direction:column;height:100%;padding:35px 30px;background:var(--white);border:1px solid var(--border);border-radius:10px}
+.review-card .review-quote{font-size:28px;color:var(--theme);margin-bottom:18px}
+.review-card p{flex:1;margin-bottom:25px}
+.review-author{display:flex;align-items:center;gap:15px}
+.review-author h5{margin:0}
+.review-avatar{width:50px;height:50px;flex:none;border-radius:50%;background:var(--theme);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700}
+.reviews-slider.testimonial-carousel-active .slide-dots{display:flex;flex-wrap:wrap;justify-content:center;width:auto;height:auto;margin:30px 0 0;padding:0;border:0}
+.reviews-slider.testimonial-carousel-active .slide-dots li{margin:5px}
