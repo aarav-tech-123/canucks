@@ -1623,7 +1623,7 @@ if (!empty($img_url)) {
 
     <!-- Related Blogs Section -->
 
-    <div class="blog-cta-container">
+    <!-- <div class="blog-cta-container">
 
         <section class="blog-section">
 
@@ -1903,7 +1903,7 @@ if (!empty($img_url)) {
 
         </section>
 
-    </div>
+    </div> -->
 
 
     <!-- CTA Section -->
